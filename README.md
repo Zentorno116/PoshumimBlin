@@ -7,7 +7,7 @@
 `docker build -t name .`
 
 #### Запуск контейнера
-`docker run -v $(pwd):/opt/poshumim --env-file=.env" --gpus=all -e TZ=Europe/Moscow -itd cost-prediction /bin/bash `
+`docker run -v $(pwd):/opt/poshumim --env-file=.env" --gpus=all -e TZ=Europe/Moscow -itd poshumim /bin/bash`
  
 #### Вход в контейнер
 `docker exec -it poshumim /bin/bash`
